@@ -1,7 +1,7 @@
 # Task Mentor
 
 
-*Forked from the team repository. My contributions: database design, profile and task services, merging, deployment fix, final README.*
+*Forked from the team repository. My contributions: database layer (PR #5), service layer (PR #10), REST API and secure image upload (PR #17), pre-release testing report, deployment fix (PR #27), and final README (PR #29).*
 
 > A web application that connects college students with professionals through structured, task-based mentorship
 
