@@ -1,5 +1,8 @@
 # Task Mentor
 
+
+*Forked from the team repository. My contributions: database design, profile and task services, merging, deployment fix, final README.*
+
 > A web application that connects college students with professionals through structured, task-based mentorship
 
 **Live Demo:** [https://task-mentor.netlify.app](https://task-mentor.netlify.app) *(if deployed)*  
