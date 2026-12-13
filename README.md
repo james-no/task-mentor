@@ -5,9 +5,8 @@
 
 > A web application that connects college students with professionals through structured, task-based mentorship
 
-**Live Demo:** [https://task-mentor.netlify.app](https://task-mentor.netlify.app) *(if deployed)*  
-**Repository:** [https://github.com/don-strong/task-mentor](https://github.com/don-strong/task-mentor)  
-**Video Demonstration:** *(Insert URL here)*
+**Live Demo:** [https://task-mentor.netlify.app](https://task-mentor.netlify.app)  
+**Original team repository:** [https://github.com/don-strong/task-mentor](https://github.com/don-strong/task-mentor)  
 
 ---
 
@@ -310,7 +309,7 @@ For more detailed information, see these supplementary documents in the reposito
 ## 🎓 Academic Project Information
 
 **Course:** CS 301 - Software Engineering  
-**Institution:** *(Your University)*  
+**Institution:** Skagit Valley College  
 **Quarter:** Fall 2025  
 **Final Submission:** December 10, 2025
 
